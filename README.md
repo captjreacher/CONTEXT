@@ -1,41 +1,20 @@
 # MGRNZ Context
 
-Shared context repository for the MGRNZ ecosystem. This repo provides the foundational documents, templates, and standards that agents and products use to coordinate.
+Shared Knowledge Plane for the ecosystem. This repository owns vocabulary, shared context, templates, schemas, standards and evidence references, not production runtime or operational data.
 
-## What is MGRNZ?
+## Start here
+- [Agent Context](AGENT_CONTEXT.md) — concise onboarding and boundaries.
+- [Ecosystem map](ecosystem/ecosystem-context.md) — constitutional ownership and implementation evidence.
+- [Router guidance](ecosystem/router-prompt.md) — route work to the correct owner.
+- [Machine-readable index](ecosystem/index.yaml) — public-safe component roles; not a production inventory.
+- [HOST constitution](https://github.com/captjreacher/HOST-kernel/blob/main/docs/constitution/ecosystem-constitution.md) — authoritative governance.
+- [Standards](standards/) — deployment and repository guardrails.
+- [Blueprints](blueprints/) and [templates](templates/) — reusable schemas and patterns.
 
-MGRNZ is the **core orchestration layer** for a multi-product ecosystem. Products integrate through MGRNZ via events rather than talking directly to each other.
+## Status
+The early sequential phase plan is historical; current priorities are held in the authorized Planning Plane. Existing products and runtimes may differ from original design. Verify actual implementation, version, deployment and authority in the owning repository or approved operational evidence. Do not infer that every product runs through HOST, a common event bus, or an orchestration service.
 
-## Repository Structure
-
-```
-/ecosystem/     # Core ecosystem context and routing guidance
-/templates/     # Canonical templates for common patterns (Phase 2)
-/blueprints/    # Enforcement blueprints and schemas (Phase 2)
-/standards/     # Cross-cutting standards (Phase 3)
-```
-
-## Quick Start
-
-**For agents**: Start with [`/ecosystem/router-prompt.md`](ecosystem/router-prompt.md) to understand how to route work.
-
-**For humans**: Read [`/ecosystem/ecosystem-context.md`](ecosystem/ecosystem-context.md) for the architectural overview.
-
-**For integrations**: Check [`/ecosystem/index.yaml`](ecosystem/index.yaml) for the machine-readable ecosystem registry.
-
-## Current Phase
-
-**Phase 1: Bootstrap** (current)
-- Core ecosystem docs
-- Reserved directory structure
-- Governance foundations
-
-See [`/ecosystem/index.yaml`](ecosystem/index.yaml) for the full roadmap.
-
-## Contributing
-
-Changes to this repository affect the entire ecosystem. Please open an issue or draft PR for discussion before making changes.
+This public repository contains no private portfolio/tracking data, credentials or live system evidence. Propose changes for review and avoid duplicating canonical governance.
 
 ## License
-
-MIT — see [LICENSE](LICENSE)
+MIT — see [LICENSE](LICENSE).

@@ -1,39 +1,39 @@
-# MGRNZ Ecosystem Index
-# Machine-readable registry of ecosystem components
-
-version: "1.0"
-lastUpdated: "2026-05-03"
-
+# Public-safe MGRNZ ecosystem role index (not an operational registry).
+version: "1.1"
+lastUpdated: "2026-12-31"
+status: governance_knowledge_map
 core:
   name: MGRNZ
-  role: orchestration
-  description: Central event bus and coordination layer
-
+  role: shared_execution
+  description: Shared operational workflows and coordination within verified boundaries
+planes:
+  control:
+    owner: HOST
+    role: constitutional governance and contracts
+  knowledge:
+    owner: CONTEXT
+    role: shared knowledge model and evidence references
+  planning:
+    owner: Roadmap
+    role: priorities and dependency sequencing
+  execution:
+    owner: MGRNZ and product repositories
+    role: governed operation and domain delivery
+operatorSurface:
+  name: Cockpit
+  role: task handoff, operational controls and evidence views
+  runtimeAdoption: unverified_per_product
+# Empty arrays mean no public-safe registrations verified here, not absence in production.
 products: []
-  # Products will be registered here as they integrate
-  # Example:
-  # - id: product-a
-  #   name: Product A
-  #   repo: org/product-a
-  #   events:
-  #     emits: [event.type.one, event.type.two]
-  #     subscribes: [event.type.three]
-
 eventTypes: []
-  # Canonical event types will be registered here
-  # Example:
-  # - type: order.created
-  #   schema: /blueprints/events/order-created.json
-  #   emitters: [product-a]
-  #   subscribers: [product-b, product-c]
-
 directories:
   ecosystem: /ecosystem/
   templates: /templates/
   blueprints: /blueprints/
   standards: /standards/
-
+# Preserve historical phase field and type for existing consumers; do not use as current planning authority.
 phases:
+  status: historical_not_active
   current: 1
   roadmap:
     - phase: 1
