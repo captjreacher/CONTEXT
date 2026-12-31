@@ -1,47 +1,17 @@
 # Agent Context — MGRNZ Ecosystem
 
-This repository is the shared context source for agents working across the MGRNZ ecosystem.
+Start here, then read the [ecosystem map](ecosystem/ecosystem-context.md), [routing guidance](ecosystem/router-prompt.md), applicable standards and the target repository. Do not infer runtime adoption, authorization or current production state from architecture diagrams.
 
-## Primary Rule
+## Ownership
+- HOST: constitutional Control Plane, provider-neutral governance and contracts. Read the [constitution and operating model](https://github.com/captjreacher/HOST-kernel/blob/main/docs/constitution/ecosystem-constitution.md).
+- CONTEXT: shared vocabulary, knowledge and evidence references, not an execution queue or a copy of operational data.
+- Roadmap: planning and priorities; access only with authorization.
+- MGRNZ and product repositories: execution; products own their domain logic and release responsibilities. Cockpit is the operator surface, not a privileged runtime. Execution adapters are optional and must be verified.
 
-Do not guess ecosystem architecture. Read this repository first, then inspect the target product repository.
+The agent launchpad direction is a governed task handoff and result-review surface. A task or skill never grants permissions. The exact production runtime/integration status belongs in the owning repository and authorized operational evidence.
 
-## Current Ecosystem Model
+## Agent behaviour
+Establish task intent, scope, environment, actor, applicable authority, affected ownership and risk before action. Reversible intake can establish scope; implementation links approved work. Read current HOST governance and target repository rules; stricter existing release and domain controls remain binding. Do not invent Objective IDs, self-authorize access or treat a draft/merge/CI pass as deployment. Use authorized least-privilege identity, versioned context/skill references, bounded tools, budget and duration, and truthful result/evidence. Do not copy secrets or private assets into this public knowledge repo. 
 
-- MGRNZ is the core context, content, advisory IP, and event coordination layer.
-- Paperclip is the operational orchestration layer and Cockpit control plane.
-- MAXAI / Maximised AI is an AI-facing brand and demo surface.
-- EngageGroovy is the agency, intake, content, and marketing execution channel.
-- FunkMyBrand / PlayerCard is the CV deployment/product surface.
-
-Products should remain independent. Shared behaviour should be expressed through event contracts, templates, and deployment policies in this context repo.
-
-## Repo Reading Order for Agents
-
-1. README.md
-2. ecosystem/ecosystem-context.md
-3. ecosystem/router-prompt.md
-4. ecosystem/deployment-airway.md
-5. ecosystem/staging-implementation.md
-6. standards/repo-boundaries.md
-7. standards/staging-only-policy.md
-8. blueprints/events/deployment-events-v1.md
-9. templates/github-actions/staging-static-deploy.yml
-
-## Deployment Rule
-
-New builds and one-shot apps may deploy to staging only:
-
-https://staging.maximisedai.com/<app-slug>/
-
-They must not deploy to production domains unless a separate Cockpit-controlled production promotion process exists.
-
-## Agent Behaviour
-
-Agents may create app-specific staging workflows using the canonical template, add deployment manifests to new repos, emit or document deployment events, and improve this context repo when gaps are found.
-
-Agents must not add production deploy workflows to one-shot/new-build repos, hard-code live domains as deploy targets, bypass Cockpit/Paperclip deployment control, mix MGRNZ content architecture into unrelated product repos, or move existing live-site deployment models unless explicitly instructed.
-
-## When to Escalate
-
-Escalate before changing production deployment flow, DNS or domain ownership assumptions, event contract names, environment setup conventions, repo boundaries, or live production paths.
+## Deployment
+Read [deployment airway](ecosystem/deployment-airway.md), [staging implementation](ecosystem/staging-implementation.md), [repository boundaries](standards/repo-boundaries.md), [staging-only policy](standards/staging-only-policy.md) and [deployment events](blueprints/events/deployment-events-v1.md). New builds/one-shot apps remain staging-only at the approved staging target; use existing templates if applicable. Production promotion requires the separate binding repository/owner approvals, not this context. Do not change live-site deployment models, DNS, credentials, tenant access, commercial, migration or production operations without exact authority. 
